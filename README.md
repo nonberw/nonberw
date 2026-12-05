@@ -48,7 +48,7 @@ No RL libraries, no IK packages, no OpenCV, no pretrained models: the interestin
 ## Out in the world
 
 - **[WetlandEar](https://wetlandear.tech)**: open acoustic monitoring for nature reserves in Kazakhstan. The species classifier ([wetlandear-ml](https://github.com/nonberw/wetlandear-ml)) gets 74.2% per 3-second clip and 85.0% per recording across 268 species, against 56.3% for BirdNET on its own.
-- **[365step](https://github.com/nonberw/365step)**: an EdTech app for SAT, IELTS, ENT and programming, with an AI tutor.
+- **[365step.app ](https://github.com/nonberw/365step)**: an EdTech app for SAT, IELTS, ENT and programming, with an AI tutor.
 
 ## How I work
 
