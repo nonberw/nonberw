@@ -7,11 +7,11 @@
   <a href="https://trytetsu.com"><img src="https://img.shields.io/badge/Tetsu-trytetsu.com-c8432f?style=for-the-badge" alt="Tetsu: trytetsu.com"></a>
 </p>
 
-**Founder of [Athena Labs](https://www.athenaa.xyz/).** Physical AI that doesn't start at $15,000: robot arms and rugged edge AI computers for schools, labs and industry, designed and built in Almaty.
+**Founder of [Athena Labs](https://www.athenaa.xyz/).** Physical AI that doesn't start at $15,000: robot arms and rugged edge AI computers for schools, labs and industry, designed and built in Almaty
 
 **Building [Tetsu](https://trytetsu.com).** Describe it, build it: from one sentence to real CAD, wiring and firmware for robots and hardware.
 
-First exit at 15 ($50k). Math olympiad. Into AI, robotics, physical AI, startups and venture.
+First exit at 15 ($50k). Math olympiad. Into AI, robotics, physical AI, startups and venture
 
 <p align="center">
   <img src="assets/hands.svg" width="100%" alt="A human hand and a robot hand reach for each other until a spark jumps between their fingertips.">
@@ -22,7 +22,7 @@ First exit at 15 ($50k). Math olympiad. Into AI, robotics, physical AI, startups
 **[SUSS](https://github.com/nonberw/suss): What a Transformer Learns When It Adapts to Unknown Physics In-Context.** A pre-registered mechanistic study. Small transformers are Bayes-optimal while data are scarce, the mechanism I pre-registered (an estimate in the residual stream) is not there, and the sufficient statistics turn out to live in the attention key-value memory: swapping only those keys and values between episodes moves 91-94% of the behaviour, and a second pre-registration confirmed it on three other architectures (11 of 11 tests). Also MuJoCo contact physics and an in-context controller that learns to explore.
 [Paper](https://github.com/nonberw/suss/blob/main/paper/main.pdf) · [Project page](https://nonberw.github.io/suss/) · [DOI 10.5281/zenodo.24031898](https://doi.org/10.5281/zenodo.24031898)
 
-**[LISTEN](https://github.com/nonberw/listen): When Do Robot Policies Learn to Listen?** A controlled, pre-registered study of why language-conditioned robot policies ignore their instructions. Holding the data budget, expert and architecture fixed and raising only the share of scenes demonstrated with several instructions from 0 to 0.5 lifts counterfactual instruction following from 48.9% to 71.3%.
+**[LISTEN](https://github.com/nonberw/listen): When Do Robot Policies Learn to Listen?** A controlled, pre-registered study of why language-conditioned robot policies ignore their instructions. Holding the data budget, expert and architecture fixed and raising only the share of scenes demonstrated with several instructions from 0 to 0.5 lifts counterfactual instruction following from 48.9% to 71.3%
 [Paper](https://github.com/nonberw/listen/blob/main/paper/main.pdf) · [Project page](https://nonberw.github.io/listen/) · [DOI 10.5281/zenodo.24041281](https://doi.org/10.5281/zenodo.24041281)
 
 ## Robot learning from scratch
@@ -47,7 +47,7 @@ No RL libraries, no IK packages, no OpenCV, no pretrained models: the interestin
 
 ## Out in the world
 
-- **[WetlandEar](https://wetlandear.tech)**: open acoustic monitoring for nature reserves in Kazakhstan. The species classifier ([wetlandear-ml](https://github.com/nonberw/wetlandear-ml)) gets 74.2% per 3-second clip and 85.0% per recording across 268 species, against 56.3% for BirdNET on its own.
+- **[WetlandEar.](https://wetlandear.tech)**: open acoustic monitoring for nature reserves in Kazakhstan. The species classifier ([wetlandear-ml](https://github.com/nonberw/wetlandear-ml)) gets 74.2% per 3-second clip and 85.0% per recording across 268 species, against 56.3% for BirdNET on its own.
 - **[365step.app ](https://github.com/nonberw/365step)**: an EdTech app for SAT, IELTS, ENT and programming, with an AI tutor.
 
 ## How I work
