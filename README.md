@@ -7,7 +7,7 @@
   <a href="https://trytetsu.com"><img src="https://img.shields.io/badge/Tetsu-trytetsu.com-c8432f?style=for-the-badge" alt="Tetsu: trytetsu.com"></a>
 </p>
 
-**Founder of [Athena Labs](https://www.athenaa.xyz/).** Physical AI that doesn't start at $15,000: robot arms and rugged edge AI computers for schools, labs and industry, designed and built in Almaty
+**Founder of [Athena Labs](https://www.athenaa.xyz/).** Physical AI that doesn't start at $15,000: robot arms and rugged edge AI computers for schools, labs and industry, designed and built in Almaty.
 
 **Building [Tetsu](https://trytetsu.com).** Describe it, build it: from one sentence to real CAD, wiring and firmware for robots and hardware.
 
