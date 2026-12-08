@@ -11,7 +11,7 @@
 
 **Building [Tetsu](https://trytetsu.com).** Describe it, build it: from one sentence to real CAD, wiring and firmware for robots and hardware.
 
-First exit at 15 ($50k). Math olympiad. Into AI, robotics, physical AI, startups and venture.
+First exit at 15 ($50k). Math olympiad. Into AI, robotics, physical AI, startups and venture
 
 <p align="center">
   <img src="assets/hands.svg" width="100%" alt="A human hand and a robot hand reach for each other until a spark jumps between their fingertips.">
