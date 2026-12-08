@@ -25,7 +25,7 @@ First exit at 15 ($50k). Math olympiad. Into AI, robotics, physical AI, startups
 **[LISTEN](https://github.com/nonberw/listen): When Do Robot Policies Learn to Listen?** A controlled, pre-registered study of why language-conditioned robot policies ignore their instructions. Holding the data budget, expert and architecture fixed and raising only the share of scenes demonstrated with several instructions from 0 to 0.5 lifts counterfactual instruction following from 48.9% to 71.3%
 [Paper](https://github.com/nonberw/listen/blob/main/paper/main.pdf) · [Project page](https://nonberw.github.io/listen/) · [DOI 10.5281/zenodo.24041281](https://doi.org/10.5281/zenodo.24041281)
 
-## Robot learning from scratch.
+## Robot learning from scratch
 
 No RL libraries, no IK packages, no OpenCV, no pretrained models: the interesting parts are written by hand, then measured.
 
